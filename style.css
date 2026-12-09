@@ -936,20 +936,15 @@ footer {
   }
 }
 
-@media (max-width: 620px) {
-  .wrap {
-    width: min(100% - 32px, 1060px);
-  }
-  .nav {
-    min-height: 67px;
-  }
+/* === Tablet & Mobile Layout (<= 860px) === */
+@media (max-width: 860px) {
   .menu-toggle {
     display: block;
   }
   .nav-links {
     display: none;
     position: absolute;
-    top: 67px;
+    top: 76px;
     left: 16px;
     right: 16px;
     padding: 18px;
@@ -966,57 +961,89 @@ footer {
   .nav-links.open {
     display: flex;
   }
+
+  /* Tumpuk grid 2 kolom agar tidak sempit & meluber */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .about-layout,
+  .skills-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .skills-note {
+    max-width: none;
+  }
+  .project-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+
+/* === Mobile (<= 620px) === */
+@media (max-width: 620px) {
+  .wrap {
+    width: min(100% - 32px, 1060px);
+  }
+  .nav {
+    min-height: 67px;
+  }
+  .nav-links {
+    top: 67px;
+  }
   .hero {
-    padding: 68px 0 55px;
+    padding: 48px 0 55px;
   }
   h1 {
-    font-size: clamp(3rem, 14vw, 4.3rem);
+    font-size: clamp(2.7rem, 12vw, 3.8rem);
   }
+
+  /* Proporsi lingkaran foto disesuaikan agar cincin orbit tetap terlihat */
   .hero-art {
-    min-height: 300px;
+    min-height: 310px;
+    width: 100%;
+    max-width: 310px;
+    margin: 0 auto;
   }
   .art-orbit {
-    width: 260px;
-    height: 260px;
+    width: 265px;
+    height: 265px;
   }
   .art-disc {
-    width: 250px;
-    height: 250px;
-    border-radius: 50%;
-    position: relative;
-    overflow: hidden;
-    display: grid;
-    place-items: center;
-    background: linear-gradient(145deg, #e7d1cf, #f4eae6 50%, #dbe5e0);
-    box-shadow: 0 24px 60px rgba(94, 53, 72, 0.18);
-  }
-  .art-disc::before {
-    content: "";
-    position: absolute;
-    inset: 14px;
-    border: 1.5px solid rgba(255, 255, 255, 0.85);
-    border-radius: 50%;
-    z-index: 2;
-    pointer-events: none;
+    width: 195px;
+    height: 195px;
   }
   .art-disc img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
     object-position: 78% 28%;
   }
   .art-initial {
-    font-size: 5rem;
+    font-size: 4.5rem;
+  }
+  .art-note {
+    top: 12px;
+    left: 0;
+    font-size: 0.95rem;
   }
   .art-caption {
     right: 0;
     bottom: 6px;
+    padding: 11px 14px;
   }
+
   section {
     padding: 55px 0;
   }
   .section-top {
     column-gap: 13px;
+  }
+  .glass-panel {
+    padding: 24px 20px;
+    border-radius: 20px;
   }
   .project-intro {
     margin-left: 0;
@@ -1027,10 +1054,6 @@ footer {
   .project-body {
     padding: 22px 14px 16px;
   }
-  .project-columns {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
   .skills-list {
     grid-template-columns: 1fr;
   }
@@ -1039,10 +1062,6 @@ footer {
   }
   .skill-row:last-child {
     border-bottom: none;
-  }
-  .timeline-item {
-    grid-template-columns: 1fr;
-    gap: 5px;
   }
   .education-line {
     align-items: flex-start;
@@ -1063,8 +1082,10 @@ footer {
   .social-links {
     justify-content: flex-start;
   }
-  footer {
+  footer,
+  .footer-three {
     flex-direction: column;
+    text-align: center;
   }
 }
 

@@ -125,96 +125,109 @@
           <span class="section-no">02 /</span>
           <h2 class="section-title">Selected work</h2>
           <span class="section-sub"
-            >Turning business questions into insights through hands-on
-            analysis.</span
+            >Turning business questions into insights through hands-on analysis
+            and operational automation.</span
           >
         </div>
         <p class="project-intro">
-          A hands-on project exploring restaurant sales performance, product
-          contribution, and customer ordering patterns.
+          Click any project card below to explore the full process, formulas,
+          and outcomes.
         </p>
-        <article class="project-shell">
-          <div class="project-preview">
-            <img
-              src="https://raw.githubusercontent.com/renitaafzh/pizza-sales-data-analyst/main/dashboard/pizza_sales_dashboard.png"
-              alt="Power BI dashboard showing pizza sales performance, revenue trends, category contribution, and ordering patterns"
-              loading="lazy"
-            />
-          </div>
-          <div class="project-body">
-            <div class="project-heading">
-              <div>
-                <div class="project-type">
-                  End-to-end data analytics · Case study 01
+
+        <div class="projects-grid-two">
+          <article
+            class="project-shell project-compact project-clickable"
+            id="pizzaProjectCard"
+            role="button"
+            tabindex="0"
+            aria-haspopup="dialog"
+            aria-controls="pizzaModal"
+          >
+            <div class="project-preview">
+              <img
+                src="https://raw.githubusercontent.com/renitaafzh/pizza-sales-data-analyst/main/dashboard/pizza_sales_dashboard.png"
+                alt="Power BI dashboard showing pizza sales performance"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-heading">
+                <div>
+                  <div class="project-type">Data Analytics · Case study 01</div>
+                  <h3>Pizza Place Sales Analysis</h3>
                 </div>
-                <h3>Pizza Place Sales Analysis</h3>
+                <span class="project-index">01</span>
               </div>
-              <span class="project-index">01</span>
-            </div>
-            <p class="project-desc">
-              An end-to-end sales analysis project exploring restaurant
-              performance, product contribution, and customer ordering patterns.
-              I cleaned and prepared the raw datasets, used SQL to investigate
-              business questions, and built an interactive Power BI dashboard to
-              communicate the results.
-            </p>
-            <div class="project-columns">
-              <div>
-                <h4>My process</h4>
-                <ul>
-                  <li>
-                    Cleaned and transformed four datasets using Python and
-                    Pandas.
-                  </li>
-                  <li>
-                    Used MySQL to analyze sales KPIs, product performance, and
-                    ordering patterns.
-                  </li>
-                  <li>
-                    Built a Power BI data model and created KPI measures using
-                    DAX.
-                  </li>
-                </ul>
+              <p class="project-desc">
+                End-to-end sales analysis using Python, MySQL, and Power BI to
+                uncover revenue trends, category contribution, and peak ordering
+                hours.
+              </p>
+              <div class="project-tools">
+                <span class="tool">Python · Pandas</span
+                ><span class="tool">MySQL</span
+                ><span class="tool">Power BI</span><span class="tool">DAX</span>
               </div>
-              <div>
-                <h4>What I found</h4>
-                <ul>
-                  <li>
-                    The Classic category generated the largest revenue
-                    contribution at approximately 26.9%.
-                  </li>
-                  <li>July recorded the highest monthly revenue.</li>
-                  <li>
-                    Orders were concentrated around lunchtime, particularly
-                    between 12 PM and 1 PM.
-                  </li>
-                  <li>Friday recorded the highest order volume.</li>
-                </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="text-link modal-trigger-btn"
+                  id="openPizzaModalBtn"
+                >
+                  Read full case study ↗
+                </button>
               </div>
             </div>
-            <div class="project-tools">
-              <span class="tool">Python · Pandas</span
-              ><span class="tool">MySQL</span><span class="tool">Power BI</span
-              ><span class="tool">DAX</span>
+          </article>
+
+          <article
+            class="project-shell project-compact project-clickable"
+            id="adminProjectCard"
+            role="button"
+            tabindex="0"
+            aria-haspopup="dialog"
+            aria-controls="payrollModal"
+          >
+            <div class="project-preview">
+              <img
+                src="dashboard.png"
+                alt="Excel executive dashboard showing HR payroll, BPJS JP deductions, and prorated THR summary"
+                loading="lazy"
+              />
             </div>
-            <div class="project-actions">
-              <a
-                class="text-link"
-                href="https://github.com/renitaafzh/pizza-sales-data-analyst"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Explore the repository ↗</a
-              >
-              <a
-                class="text-link"
-                href="https://github.com/renitaafzh/pizza-sales-data-analyst/blob/main/dashboard/pizzas_sales_dashboard.pbix"
-                target="_blank"
-                rel="noopener noreferrer"
-                >View Power BI file ↗</a
-              >
+            <div class="project-body">
+              <div class="project-heading">
+                <div>
+                  <div class="project-type">
+                    HR Administration · Case study 02
+                  </div>
+                  <h3>HR Payroll, BPJS JP &amp; Prorated THR System</h3>
+                </div>
+                <span class="project-index">02</span>
+              </div>
+              <p class="project-desc">
+                Multi-sheet Excel automation for monthly payroll, BPJS JP wage
+                caps, and tenure-based prorated THR across 25 employees and 5
+                divisions.
+              </p>
+              <div class="project-tools">
+                <span class="tool">Microsoft Excel</span
+                ><span class="tool">XLOOKUP · INDEX/MATCH</span
+                ><span class="tool">MIN · DATEDIF</span
+                ><span class="tool">SUMIF · COUNTIF</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="text-link modal-trigger-btn"
+                  id="openPayrollModalBtn"
+                >
+                  Read full case study ↗
+                </button>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
+        </div>
       </section>
 
       <section class="wrap reveal" id="skills">
@@ -522,6 +535,303 @@
       </section>
     </main>
 
+    <!-- Modal 01: Pizza Place Sales Analysis -->
+    <div
+      class="case-modal-backdrop"
+      id="pizzaModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pizzaModalTitle"
+    >
+      <div class="case-modal">
+        <div class="case-modal-top">
+          <div>
+            <div class="overline modal-overline">
+              End-to-end Data Analytics · Case Study 01
+            </div>
+            <h2 class="case-modal-title" id="pizzaModalTitle">
+              Pizza Place Sales Analysis
+            </h2>
+            <p class="case-modal-lead">
+              An end-to-end sales analysis project exploring restaurant
+              performance, product contribution, and customer ordering patterns
+              using Python, SQL, and Power BI.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="case-modal-close"
+            data-close-modal="pizzaModal"
+            aria-label="Close case study"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-block">
+          <div class="project-columns">
+            <div>
+              <h3>My process</h3>
+              <ul class="modal-list">
+                <li>
+                  Cleaned and transformed four datasets using Python and Pandas.
+                </li>
+                <li>
+                  Used MySQL to analyze sales KPIs, product performance, and
+                  ordering patterns.
+                </li>
+                <li>
+                  Built a Power BI data model and created KPI measures using
+                  DAX.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>What I found</h3>
+              <ul class="modal-list">
+                <li>
+                  The Classic category generated the largest revenue
+                  contribution at approximately 26.9%.
+                </li>
+                <li>July recorded the highest monthly revenue.</li>
+                <li>
+                  Orders were concentrated around lunchtime, particularly
+                  between 12 PM and 1 PM.
+                </li>
+                <li>Friday recorded the highest order volume.</li>
+              </ul>
+            </div>
+          </div>
+          <figure class="modal-figure">
+            <img
+              src="https://raw.githubusercontent.com/renitaafzh/pizza-sales-data-analyst/main/dashboard/pizza_sales_dashboard.png"
+              alt="Power BI dashboard showing pizza sales performance"
+              loading="lazy"
+            />
+            <figcaption>
+              Interactive Power BI Dashboard — Pizza Place Sales Analysis.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="modal-bottom-bar modal-links-bar">
+          <div class="project-actions" style="margin-top: 0">
+            <a
+              class="text-link"
+              href="https://github.com/renitaafzh/pizza-sales-data-analyst"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Explore the repository ↗</a
+            >
+            <a
+              class="text-link"
+              href="https://github.com/renitaafzh/pizza-sales-data-analyst/blob/main/dashboard/pizzas_sales_dashboard.pbix"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Power BI file ↗</a
+            >
+          </div>
+          <button
+            type="button"
+            class="primary-link"
+            data-close-modal="pizzaModal"
+          >
+            Close case study
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 02: HR Payroll, BPJS JP & Prorated THR -->
+    <div
+      class="case-modal-backdrop"
+      id="payrollModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="payrollModalTitle"
+    >
+      <div class="case-modal">
+        <div class="case-modal-top">
+          <div>
+            <div class="overline modal-overline">
+              HR Administration &amp; Excel Automation · Case Study 02
+            </div>
+            <h2 class="case-modal-title" id="payrollModalTitle">
+              HR Payroll, BPJS JP &amp; Prorated THR System
+            </h2>
+            <p class="case-modal-lead">
+              A 4-sheet Microsoft Excel workbook designed to automate monthly
+              payroll, BPJS Jaminan Pensiun (JP) salary-cap deductions, and
+              tenure-based prorated THR for 25 employees across five divisions.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="case-modal-close"
+            data-close-modal="payrollModal"
+            aria-label="Close case study"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-kpi-strip">
+          <div class="modal-kpi-box">
+            <div class="modal-kpi-label">Active Headcount</div>
+            <div class="modal-kpi-val">25 Employees</div>
+            <div class="modal-kpi-note">Across 5 divisions</div>
+          </div>
+          <div class="modal-kpi-box">
+            <div class="modal-kpi-label">Total Net Payroll</div>
+            <div class="modal-kpi-val">Rp224.555.822</div>
+            <div class="modal-kpi-note">After 1% BPJS JP deduction</div>
+          </div>
+          <div class="modal-kpi-box">
+            <div class="modal-kpi-label">Total THR Budget</div>
+            <div class="modal-kpi-val">Rp198.599.999</div>
+            <div class="modal-kpi-note">Full (100%) &amp; Prorated</div>
+          </div>
+          <div class="modal-kpi-box">
+            <div class="modal-kpi-label">BPJS JP Deductions</div>
+            <div class="modal-kpi-val">Rp2.044.178</div>
+            <div class="modal-kpi-note">Capped at Rp11.086.300</div>
+          </div>
+        </div>
+
+        <div class="modal-block">
+          <h3>1. Problem &amp; Workbook Architecture</h3>
+          <p>
+            Manual payroll and holiday allowance (THR) processing often leads to
+            formula errors—especially when enforcing statutory BPJS JP wage caps
+            and calculating prorated THR by join date. I structured the workbook
+            into four connected layers:
+          </p>
+          <ul class="modal-list">
+            <li>
+              <strong>Master Karyawan:</strong> Static employee database (ID,
+              Name, Division, Status, Join Date, Base Salary) protected with
+              Data Validation dropdowns.
+            </li>
+            <li>
+              <strong>Parameter Aturan:</strong> Centralized policy constants
+              (BPJS JP cap Rp11.086.300, 1% rate, THR cutoff date, 12-month
+              threshold) so updates never require editing individual formulas.
+            </li>
+            <li>
+              <strong>Perhitungan Gaji &amp; THR:</strong> Automated calculation
+              engine pulling employee data and computing deductions, tenure, and
+              THR.
+            </li>
+            <li>
+              <strong>Dashboard &amp; Ringkasan:</strong> Executive KPI cards,
+              department cost summary, and comparative bar chart.
+            </li>
+          </ul>
+          <figure class="modal-figure">
+            <img
+              src="ss master data.png"
+              alt="Master Data Karyawan sheet showing structured employee records"
+              loading="lazy"
+            />
+            <figcaption>
+              Master Karyawan sheet storing clean, validated employee records.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="modal-block">
+          <h3>2. Formula Logic &amp; Calculation Flow</h3>
+          <p>
+            All formulas use absolute references ($) across sheets to stay
+            accurate when copied down:
+          </p>
+          <div class="modal-formula-grid">
+            <div class="modal-formula-card">
+              <h4>Dynamic Employee Lookup</h4>
+              <p>
+                Combined <strong>XLOOKUP</strong> and
+                <strong>INDEX + MATCH</strong> by Employee ID to retrieve names,
+                divisions, statuses, join dates, and base salaries.
+              </p>
+              <span class="modal-formula-code">XLOOKUP / INDEX + MATCH</span>
+            </div>
+            <div class="modal-formula-card">
+              <h4>BPJS JP Wage Cap &amp; Rounding</h4>
+              <p>
+                Used <strong>MIN</strong> to cap pensionable wages at
+                Rp11.086.300, then multiplied by 1% and rounded to whole rupiah
+                with <strong>ROUND</strong>.
+              </p>
+              <span class="modal-formula-code"
+                >ROUND(MIN(Salary; Cap)*1%; 0)</span
+              >
+            </div>
+            <div class="modal-formula-card">
+              <h4>Tenure &amp; Prorated THR</h4>
+              <p>
+                Calculated full months of service with
+                <strong>DATEDIF</strong>, then applied <strong>IF</strong> rules
+                for 100% vs. prorated THR.
+              </p>
+              <span class="modal-formula-code"
+                >DATEDIF(JoinDate; Cutoff; "m")</span
+              >
+            </div>
+            <div class="modal-formula-card">
+              <h4>Department Aggregation</h4>
+              <p>
+                Summarized headcount, net pay, deductions, and THR per division
+                using <strong>COUNTA</strong>, <strong>COUNTIF</strong>, and
+                <strong>SUMIF</strong>.
+              </p>
+              <span class="modal-formula-code">COUNTIF &amp; SUMIF</span>
+            </div>
+          </div>
+          <figure class="modal-figure">
+            <img
+              src="perhitungan_gaji.png"
+              alt="Perhitungan Gaji dan THR sheet showing automated calculations"
+              loading="lazy"
+            />
+            <figcaption>
+              Perhitungan Gaji &amp; THR sheet with transparent intermediate
+              columns.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="modal-block">
+          <h3>3. Executive Dashboard &amp; Outcome</h3>
+          <p>
+            The summary tab converts row-level payroll records into an executive
+            view—featuring four KPI cards, a division-level cost table, and a
+            comparative chart of Base Salary vs. THR Budget.
+          </p>
+          <figure class="modal-figure">
+            <img
+              src="dashboard.png"
+              alt="Executive dashboard summarizing headcount, net salary, THR budget, and division chart"
+              loading="lazy"
+            />
+            <figcaption>
+              Dashboard &amp; Ringkasan sheet with automated KPIs and division
+              comparison chart.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="modal-bottom-bar">
+          <button
+            type="button"
+            class="primary-link"
+            data-close-modal="payrollModal"
+          >
+            Close case study
+          </button>
+        </div>
+      </div>
+    </div>
+
     <footer class="wrap footer-three">
       <a class="wordmark" href="#home">Renita Fauziah<span>.</span></a>
       <span class="footer-mid"
@@ -561,6 +871,73 @@
       } else {
         revealItems.forEach((item) => item.classList.add("visible"));
       }
+
+      function openCaseModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeCaseModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      const cardBindings = [
+        {
+          card: "pizzaProjectCard",
+          btn: "openPizzaModalBtn",
+          modal: "pizzaModal",
+        },
+        {
+          card: "adminProjectCard",
+          btn: "openPayrollModalBtn",
+          modal: "payrollModal",
+        },
+      ];
+
+      cardBindings.forEach(({ card, btn, modal }) => {
+        const cardEl = document.getElementById(card);
+        const btnEl = document.getElementById(btn);
+        if (cardEl) {
+          cardEl.addEventListener("click", () => openCaseModal(modal));
+          cardEl.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openCaseModal(modal);
+            }
+          });
+        }
+        if (btnEl) {
+          btnEl.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openCaseModal(modal);
+          });
+        }
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+        btn.addEventListener("click", () =>
+          closeCaseModal(btn.getAttribute("data-close-modal")),
+        );
+      });
+
+      document.querySelectorAll(".case-modal-backdrop").forEach((backdrop) => {
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) closeCaseModal(backdrop.id);
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          document
+            .querySelectorAll(".case-modal-backdrop.open")
+            .forEach((m) => closeCaseModal(m.id));
+        }
+      });
     </script>
   </body>
 </html>
